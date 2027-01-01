@@ -1,0 +1,6 @@
+{
+  "name": "Shekhar Hacker — Blogger XML Renovator & Live Studio",
+  "description": "Audit, renovate, live-preview, and export a clean, fast, malware-free Blogger XML template for Shekhar Hacker / All Project Kashyap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
